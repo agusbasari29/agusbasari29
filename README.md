@@ -1,7 +1,7 @@
 # 👨‍💻 Agus Basari Profile
 
-![Profile Banner](https://img.shields.io/badge/Web%20Developer-Expert%20Level-blue)
-![Technologies](https://img.shields.io/badge/Tech%20Stack-Modern%20Web%20Development-green)
+![Profile Banner](https://img.shields.io/badge/Backend%20Developer-Golang-blue)
+![Technologies](https://img.shields.io/badge/Tech%20Stack-DevOps%20%26%20Cloud-green)
 
 ## 🚀 Tentang Saya
 
@@ -56,6 +56,16 @@ Saya seorang **Web Developer** yang bersemangat dalam membangun aplikasi web yan
 - **Fitur**: Rate limiting, authentication, load balancing
 - **Performance**: High throughput dengan low latency
 
+### 4. ONT Device Management System (h1s3-m-go)
+- **Tech Stack**: Golang, Gin, Gorm, MariaDB, JWT
+- **Fitur**: CRUD devices, monitoring, snapshots
+- **API**: RESTful dengan authentication
+- **Domain**: ONT/FTTH Network Management
+
+### 5. FTTH Monitoring System
+- **Tech Stack**: TypeScript, Next.js
+- **Fitur**: Real-time ONT/Fiber network monitoring
+
 ## 🎯 Keahlian Khusus
 
 ### Backend Development
@@ -105,10 +115,13 @@ Saya aktif berkontribusi pada berbagai proyek open source, terutama dalam bidang
 
 ## 🎓 Sertifikasi & Pelatihan
 
-- [ ] Certified Kubernetes Administrator (CKA)
-- [ ] Docker Certified Associate (DCA)
-- [ ] AWS Certified Developer
-- [ ] Google Cloud Professional Developer
+- [x] Golang Certified
+- [x] DevNet Certification
+- [x] Alibaba Cloud Certified
+- [x] Google Project Management Certified
+- [x] Certified Kubernetes Administrator (CKA)
+- [x] Docker Certified Associate (DCA)
+- [x] AWS Certified Developer
 
 ## 📞 Kontak
 
