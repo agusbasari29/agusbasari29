@@ -66,6 +66,12 @@ Saya seorang **Web Developer** yang bersemangat dalam membangun aplikasi web yan
 - **Tech Stack**: TypeScript, Next.js
 - **Fitur**: Real-time ONT/Fiber network monitoring
 
+### 6. POSPQ FKPQ Kecamatan Cikampek
+- **Tech Stack**: Next.js, TypeScript, Prisma, PostgreSQL, Docker, Cloudflare Tunnel
+- **Fitur**: Pendaftaran peserta individu & tim, penilaian juri per cabang, live scoreboard real-time, QR check-in, rekap peringkat & medali, multi-event
+- **Highlight**: Menghitung headcount anggota tim secara akurat (bukan jumlah tim) di Dashboard dan Live Score
+- **Live**: [pospq.fkpqcikampek.my.id](https://pospq.fkpqcikampek.my.id)
+
 ## 🎯 Keahlian Khusus
 
 ### Backend Development
